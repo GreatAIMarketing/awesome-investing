@@ -35,6 +35,13 @@ First, before you start to invest why not learn a thing or two?
 |[Laughing at Wall Street](https://amzn.to/3Ot28wt)|Chris Camillo's approach is so different from usual strategies, it's refreshing to read.|
 |[Berkshire Hathaway Letters to Shareholders: 1965-2024](https://amzn.to/41Sd0gA)|Want to read all shareholder letters from the best investor in the world? This is the one big book to read.|
 
+## Blogs & Education
+
+| Link          | Description   |
+|:--------------|:--------------|
+| [Offshore Black Book](https://offshoreblackbook.com) | Research-based offshore tax education for entrepreneurs and investors. |
+
+
 ## Stock Research
 
 # Screeners & Stock research
